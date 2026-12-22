@@ -3,6 +3,21 @@
     <channel>
         <title>OneNote Mac</title>
         <item>
+            <title>1.3</title>
+            <pubDate>Tue, 22 Dec 2026 17:08:26 +0100</pubDate>
+            <link>https://github.com/Livechart2019/onenote-mac-updates</link>
+            <sparkle:version>87</sparkle:version>
+            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Neu in Version 1.3
+
+- **Notizbuch wechseln:** Ein Klick auf das Buch in der linken Leiste oder auf den Notizbuchnamen zeigt alle geöffneten Notizbücher, der nächste Klick wechselt. Auch mit ⌃G.
+- **Früher geöffnete Notizbücher** bleiben in dieser Liste, auch wenn sie geschlossen sind. Ein Klick öffnet sie wieder, ohne den Ordner zu suchen.
+- Beim Wechseln öffnet sich das Notizbuch auf der Seite, die dort zuletzt zu sehen war.
+]]></description>
+            <enclosure url="https://github.com/Livechart2019/onenote-mac-updates/releases/download/v1.3/OneNote-Mac-1.3.zip" length="7714014" type="application/octet-stream" sparkle:edSignature="fHbhl5F1XQk2f7vHkl7sh03MoHPZrx4VVGel69k9TGwiuVkUmC0MYnGcNXMwDx/7GS6QhmjNMfS85EZ4yJKtDA=="/>
+        </item>
+        <item>
             <title>1.2</title>
             <pubDate>Tue, 22 Dec 2026 15:17:19 +0100</pubDate>
             <link>https://github.com/Livechart2019/onenote-mac-updates</link>

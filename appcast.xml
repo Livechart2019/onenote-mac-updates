@@ -1,0 +1,25 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>OneNote Mac</title>
+        <item>
+            <title>1.2</title>
+            <pubDate>Tue, 22 Dec 2026 15:17:19 +0100</pubDate>
+            <link>https://github.com/Livechart2019/onenote-mac-updates</link>
+            <sparkle:version>83</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Neu in Version 1.2
+
+- **Zoomen auf dem Trackpad:** Zwei Finger auseinander- oder zusammenziehen vergrößert oder verkleinert die ganze Seite mit Text, Bildern, Tabellen und Zeichnungen. Die Notizen selbst ändern sich dabei nicht.
+- Beim Zoomen, auch mit ⌘+ und ⌘−, bleibt die Seite an der Stelle, an der du gerade bist.
+- **Automatische Updates:** Die App findet neue Versionen selbst und installiert sie beim Beenden. Abschalten lässt es sich in den Einstellungen unter „Updates“.
+- Rückgängig stellt auch gelöschte Seiten wieder her.
+- Suchtreffer sind auf der Seite gelb markiert.
+- Webadressen werden beim Tippen zu Links, `[[Seitenname]]` verlinkt eine Seite.
+- Bilder und Anlagen lassen sich aus dem Fenster in den Finder ziehen.
+]]></description>
+            <enclosure url="https://github.com/Livechart2019/onenote-mac-updates/releases/download/v1.2/OneNote-Mac-1.2.zip" length="7590294" type="application/octet-stream" sparkle:edSignature="k7Kpgp6i63aFudx0TL6xkAnIt04LRTLCwx9nvoofGIIz5CbnnUtKwkLdebAP8B2ZHKxPaV43pH8McMHO1aKdBQ=="/>
+        </item>
+    </channel>
+</rss>
